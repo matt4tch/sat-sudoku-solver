@@ -1,0 +1,14 @@
+.DS_Store
+bin/
+*.o
+*.out
+
+# Solver outputs and benchmark scratch files
+*.assign
+*.stats
+*.cnf
+!cnf/*.cnf
+puzzle_*.txt
+puzzle_*.cnf
+assign_*.txt
+stat_*.txt
